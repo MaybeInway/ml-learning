@@ -25,7 +25,7 @@ def cost_function(X, y, W, bias, lam):
     m, n = X.shape
     y_hat = prediction(X, W, bias)
     J = 0.5 * (1 / m) * np.sum((y - y_hat) ** 2)
-    Reg = lam / (2 * n) * np.sum(W ** 2)
+    Reg = lam / (2 * n) * np.sum(W ** 2)    # L2正则项
     return J + Reg
 
 
