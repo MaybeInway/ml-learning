@@ -54,9 +54,9 @@ if __name__ == '__main__':
     print(x_train.shape)
     print(x_test.shape)
 
-    visualization(x_train)
+    # visualization(x_train)
 
-    model_selection(x_train, y_train)
+    # model_selection(x_train, y_train)
 
     # 在下面的模型参数填入上面模型选择结束后的最优参数：
     model = SGDClassifier(loss='log_loss', penalty='l2', learning_rate='constant', eta0=0.03, alpha=0.0)
