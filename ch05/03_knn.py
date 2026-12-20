@@ -65,7 +65,8 @@ def majority_vote(neighbors_labels):
 class KNN:
     def __init__(self, k=5):
         self.k = k
-
+    # KNN 并没有进行传统意义上的模型参数训练，而是将训练数据保存到模型中
+    # KNN 属于惰性学习算法（Lazy Learning），它通常不需要像神经网络那样通过反向传播更新参数，而是在预测时才计算距离、寻找近邻。
     def fit(self, x_train, y_train):
         if not 1 <= self.k <= len(x_train):
             raise ValueError("k must be between 1 and len(x_train)")
